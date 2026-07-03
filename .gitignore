@@ -1,0 +1,18 @@
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/plugins/
+
+# MCP config (contains API keys)
+.mcp.json
+
+# Claude session cache
+.claudian/
+
+# API Keys & Secrets
+99_系统/RunningHub_API_配置.md
+
+# OS
+Thumbs.db
+.DS_Store
